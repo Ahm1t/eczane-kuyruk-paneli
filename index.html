@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Eczane Kuyruk Paneli Ödevi</title>
+        <script src="app.js" defer></script>
+    </head>
+    <body>
+        <h1>Eczane Kuyruk Paneli</h1>
+        <hr>
+        <h3>Reçete/Müşteri Bilgisi Girişi</h3>
+        <form>
+            <p>
+                <label for="isim">Ad Soyad:</label>
+                <input id="isim" type="text" placeholder="Namık Kemal" required>
+            </p>
+            <p>
+                <label for="recete">Reçete No:</label>
+                <input id="recete" type="number" placeholder="Giriniz." required>
+            </p>
+            <p>
+                <label for="kategori">Kategori:</label>
+                <select id="kategori" required>
+                    <option value="" selected>İlaç Türünü Seçiniz.</option>
+                    <option value="Ağrı Kesici" >Ağrı Kesici</option>
+                    <option value="Antibiyotik" >Antibiyotik</option>
+                    <option value="Vitamin" >Vitamin</option>
+                    <option value="Kas" >Kas Gevşetici</option>
+                    <option value="Ateş Düşürücü">Ateş Düşürücü</option>
+                    <option value="Diğer" >Diğer</option>
+                </select>
+            </p>
+            <p>
+                <label for="saat">Saat(HH:MM):</label>
+                <input id="saat" type="text" placeholder="15:30" required>
+            </p>
+            <p>
+                <button onclick="hataKontrol()" id="ekle" type="button">Ekle</button>
+                <button type="reset">Tümünü Temizle</button>
+            </p>
+        </form>
+        <p id="msg"></p>
+        <hr>
+        <h3>Sıra</h3>
+        <ul id="list"></ul>
+    </body>
+</html>
